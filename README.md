@@ -1,8 +1,8 @@
 # Olá, eu sou o Arthur! 👋
 
-### 🎓 Estudante de Sistemas de Informação na UNIT (5º Período) | Desenvolvedor Back-End
+### 🎓 Estudante de Sistemas de Informação na UNIT (7º Período) | Desenvolvedor Back-End
 
-Sou um entusiasta de tecnologia de 19 anos, focado em construir soluções robustas e eficientes. Atualmente, meu foco principal é o ecossistema **Java** e **Spring Boot**, mas também transito pelo mundo do **Front-End** e **Python**.
+Sou um entusiasta de tecnologia de 20 anos, focado em construir soluções robustas e eficientes. Atualmente, meu foco principal é o ecossistema **Java** e **Spring Boot**, mas também transito pelo mundo do **Front-End** e **Python**.
 
 ---
 
